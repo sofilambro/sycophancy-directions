@@ -2,7 +2,7 @@
 
 **Sofia Lambro** — Halıcıoğlu Data Science Institute, University of California San Diego
 
-Repository: `sycophancy-directions`
+Repository: <https://github.com/sofilambro/sycophancy-directions>
 
 **Paper:** link pending; the final PDF will be added when available. The paper is a research paper formatted with
 the ICML template; it is not an ICML publication.

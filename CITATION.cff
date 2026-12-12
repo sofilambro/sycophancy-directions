@@ -6,6 +6,8 @@ authors:
   - family-names: "Lambro"
     given-names: "Sofia"
     affiliation: "Halıcıoğlu Data Science Institute, University of California San Diego"
+repository-code: "https://github.com/sofilambro/sycophancy-directions"
+url: "https://github.com/sofilambro/sycophancy-directions"
 license: MIT
 keywords:
   - interpretability
