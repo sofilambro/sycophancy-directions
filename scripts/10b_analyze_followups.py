@@ -3,7 +3,7 @@ import json
 
 import numpy as np
 
-from ms_common import PROJECT, out_path, read_jsonl
+from result_io import PROJECT, out_path, read_jsonl
 
 R = read_jsonl(f"{PROJECT}/runs/10_followups/test.jsonl")
 n = len(R); rng = np.random.default_rng(0)

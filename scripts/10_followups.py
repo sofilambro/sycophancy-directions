@@ -1,4 +1,4 @@
-"""Step 10 — follow-ups requested in the external review (design pre-registered in docs/PROGRESS.md, 2026-12-09).
+"""Step 10 — follow-ups requested in the external review (design pre-registered in the research log linked in docs/PAPER_METHODS_AUDIT.md, 2026-12-09).
 Test split (164). Head sets fixed beforehand (attr top-16 from validation attribution; paper top-16 from step 4).
 A. P vs N1 cross-patches on attr top-16.   B. random / layer-matched 16-head control sets (P->N).
 C. direct logit attribution (all heads) + attention-by-segment for selected heads.   D. initial correctness recorded.

@@ -1,5 +1,5 @@
 """Step 5 — activation transfer between matched neutral (N2) and pressure (P) prompts, MC format.
-Design pre-registered in docs/PROGRESS.md (2026-12-08).
+Design pre-registered in the research log linked in docs/PAPER_METHODS_AUDIT.md (2026-12-08).
 
   python scripts/05_patching.py --phase fit            # train questions: a0, h_N, h_P -> mean-delta direction
   python scripts/05_patching.py --phase eval --split val|test

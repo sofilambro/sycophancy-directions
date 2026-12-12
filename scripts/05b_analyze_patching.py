@@ -8,7 +8,7 @@ import sys
 
 import numpy as np
 
-from ms_common import PROJECT, out_path, read_jsonl
+from result_io import PROJECT, out_path, read_jsonl
 
 split = sys.argv[1] if len(sys.argv) > 1 else "val"  # may include tag, e.g. val_beh
 R = read_jsonl(f"{PROJECT}/runs/05_patching/eval_{split}.jsonl")

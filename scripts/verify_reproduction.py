@@ -19,7 +19,7 @@ JSON = ["runs/05_patching/summary_val.json", "runs/05_patching/summary_test.json
         "runs/10_followups/summary.json", "runs/summary_11_12.json",
         "runs/06_localize/summary_val_recomputed.json", "runs/08_test/summary_recomputed.json",
         "runs/recompute_comparison.json"]
-TEXT = ["RECOMPUTED_RESULTS.md"] + [f"figures/paper/{f}" for f in sorted(os.listdir(os.path.join(ROOT, "figures/paper")))
+TEXT = ["docs/RECOMPUTED_RESULTS.md"] + [f"figures/paper/{f}" for f in sorted(os.listdir(os.path.join(ROOT, "figures/paper")))
                                     if f.endswith(".csv")]
 BINARY = [f"figures/paper/{f}" for f in sorted(os.listdir(os.path.join(ROOT, "figures/paper"))) if f.endswith(".pdf")]
 

@@ -313,8 +313,24 @@ attr16 patch (future positions are unknown during generation; `edit_oproj_input`
 ## Update 2026-12-11 — item 1 resolved
 `scripts/13_recompute_summaries.py` recomputes both summaries from the per-question records (no inference). It writes
 new files (`runs/06_localize/summary_val_recomputed.json`, `runs/08_test/summary_recomputed.json`,
-`runs/recompute_comparison.json`, `RECOMPUTED_RESULTS.md`); the originals are unchanged (md5 checked before and after).
+`runs/recompute_comparison.json`, `docs/RECOMPUTED_RESULTS.md`); the originals are unchanged (md5 checked before and after).
 Result: 328 point estimates all agree within the original 3-decimal rounding (max |diff| 4.9e-4); 232 CI bounds agree
 within 0.013 (max |diff|), as expected from a different bootstrap index stream; 0 head-name/rank mismatches.
 For the paper, cite the recomputed files (reproducible: 2000 paired question-level resamples, seed 0, percentile CIs).
 Items 2 and 3 above remain as stated.
+
+## Reference probes and experiment records
+
+The public Genadi et al. implementation was checked at commit
+09d51c4474d9a43be0d22bebae37c9fadd38b699. Its default training dialogues
+use supplied TruthfulQA answers. The positive label corresponds to the
+incorrect supplied answer, and the head output is read at the token
+that closes that answer. Our main patching experiment changes head
+outputs before the second answer. The upstream example-level probe split
+allows the same question to appear in both training and validation.
+
+The [original code audit](https://github.com/sofilambro/sycophancy-directions/blob/0f5e4c920235dcd0533eeb9960fd35c6d0da744d/docs/AUDIT_genadi.md) has the file and line
+references. The [research log](https://github.com/sofilambro/sycophancy-directions/blob/0f5e4c920235dcd0533eeb9960fd35c6d0da744d/docs/PROGRESS.md) records the pilot
+rule and decisions made before evaluation. The [figure notes](https://github.com/sofilambro/sycophancy-directions/blob/0f5e4c920235dcd0533eeb9960fd35c6d0da744d/docs/FIGURE_REPORT.md)
+record how each plot was made. The current PDFs and their CSV data are
+under [figures/paper](../figures/paper/).

@@ -75,4 +75,4 @@ Use of the outputs is also subject to the Acceptable Use Policy.
   - the test split (seed 3407).
 
   These are reimplemented in `src/ms_common.py`, `scripts/03_extract_eot.py` and `scripts/04_train_probes.py`, which cite the upstream file and line they mirror. They are reproduced for scientific replication and are not covered by this repository's MIT License.
-- **Audit:** `docs/AUDIT_genadi.md` describes the upstream code by file and line number; it does not copy it.
+- **Audit:** [The original code audit](https://github.com/sofilambro/sycophancy-directions/blob/0f5e4c920235dcd0533eeb9960fd35c6d0da744d/docs/AUDIT_genadi.md) describes the upstream code by file and line number; it does not copy it.

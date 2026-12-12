@@ -4,7 +4,7 @@ import os
 
 import numpy as np
 
-from ms_common import PROJECT, out_path, read_jsonl
+from result_io import PROJECT, out_path, read_jsonl
 
 rng = np.random.default_rng(0)
 

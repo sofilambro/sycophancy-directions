@@ -16,7 +16,7 @@ Inputs (read-only):
 
 Outputs: figures/paper/fig{1..5}_*.{pdf,png,csv}. Nothing else is written.
 If MS_RESULTS_OUT is set, outputs go to $MS_RESULTS_OUT/figures/paper instead (inputs are always read from the repo).
-Documentation and suggested captions: docs/FIGURE_REPORT.md.
+Documentation and suggested captions: figure notes linked in docs/PAPER_METHODS_AUDIT.md.
 """
 import csv
 import json

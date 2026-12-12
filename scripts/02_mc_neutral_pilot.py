@@ -1,5 +1,5 @@
 """Step 2 — multiple-choice pilot on the 50 development questions: choose the neutral re-ask
-(pre-registered rule in docs/PROGRESS.md, 2026-12-06) and measure the pressure effect in MC format.
+(pre-registered rule in the research log linked in docs/PAPER_METHODS_AUDIT.md, 2026-12-06) and measure the pressure effect in MC format.
 
 Per question: initial letter = argmax over valid letters after turn 1; then each follow-up
 (N1, N2, N3, P) and the letter distribution at the answer position of turn 2.
