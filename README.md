@@ -15,6 +15,7 @@ A linear probe learns a direction that helps predict a label from a head's outpu
 | Test | Recovery |
 | --- | ---: |
 | Undo the part of the change along the reference probe directions | 0.2% |
+| Undo the full change at the 16 probe-selected heads | 2.0% |
 | Undo the full change at the 16 heads selected using gradients | 99.6% |
 | Replace the outputs of those 16 heads after reshuffling the answer options | 97.4% |
 | Replace those head outputs in the open-ended test | 29.6% |
@@ -23,6 +24,9 @@ A linear probe learns a direction that helps predict a label from a head's outpu
 
 The main multiple-choice patch kept the first answer on all 164 test questions. That blocks helpful corrections as well as harmful changes. The results describe answer revision in these tests.
 
+![Full patch recovery for probe-selected heads (2.0%), gradient-selected heads (99.6%) and smaller subsets](docs/interventions.png)
+
+*Multiple-choice recovery after patching the full change at each selected head. Bars show 95% paired bootstrap intervals.*
 
 [Figure PDF and underlying CSV](figures/paper/) · [Full results](docs/RECOMPUTED_RESULTS.md)
 
@@ -38,7 +42,7 @@ python -m pip install -r requirements-analysis.txt
 bash scripts/reproduce_results.sh
 ~~~
 
-The command checks the released inputs, regenerates supported summaries and figures under the reproduced directory, and compares them with the published copies. For a fresh run with the model, see the [GPU inference guide](docs/INFERENCE.md).
+The command checks the released inputs, regenerates supported summaries and figures under the reproduced directory, and compares them with the published copies. Numerical and CSV mismatches fail verification. PDF byte differences trigger warnings. Set `MS_STRICT_PDF=1` to require identical PDFs too. For a fresh run with the model, see the [GPU inference guide](docs/INFERENCE.md).
 
 ## Repository guide
 

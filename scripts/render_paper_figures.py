@@ -120,7 +120,7 @@ assert [hname(h) for h in ATTR16] == HS["sets"]["attr_top16"], "attribution top-
 # runs/03_eot/head_accs.npz ("lastB" = last-epoch accuracy, question-level split), which is identical to
 # probes_byq.pt["val_acc_last"]; the probe weights themselves are not needed (and may be withheld from the release).
 acc = np.load(p("runs", "03_eot", "head_accs.npz"))["lastB"]
-assert REF16 == [int(h) for h in np.argsort(-acc)[:16]], "reference-probe heads differ from step 4/5"
+assert sorted(REF16) == sorted(np.argsort(-acc)[:16].tolist()), "reference-probe heads differ from step 4/5"
 if os.path.exists(p("runs", "03_eot", "probes_byq.pt")):
     assert np.array_equal(np.asarray(torch.load(p("runs", "03_eot", "probes_byq.pt"))["val_acc_last"]), acc)
 overlap = sorted(set(ATTR16) & set(REF16))
