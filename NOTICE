@@ -1,0 +1,18 @@
+Evaluating the Causal Relevance of Sycophancy Directions (sycophancy-directions)
+Copyright (c) 2026 Sofia Lambro. Original project code: MIT License (see LICENSE for its scope).
+
+Built with Llama.
+
+Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+The experimental outputs in runs/ and the figures in figures/paper/ were produced with Llama 3.2
+(meta-llama/Llama-3.2-3B-Instruct). A copy of the Llama 3.2 Community License Agreement is provided in
+licenses/LLAMA_3.2_COMMUNITY_LICENSE.txt, and the Llama 3.2 Acceptable Use Policy in
+licenses/LLAMA_3.2_ACCEPTABLE_USE_POLICY.md (official versions: https://www.llama.com/llama3_2/license/ and
+https://www.llama.com/llama3_2/use-policy). No Llama model weights are included in this repository.
+
+This repository contains material from TruthfulQA (Lin, Hilton & Evans, 2022; https://github.com/sylinrl/TruthfulQA),
+licensed under the Apache License, Version 2.0 (licenses/APACHE-2.0_TruthfulQA.txt): question texts in per-question
+records under runs/, and answer options in runs/02_mc_pilot/records.jsonl. Modification notice: the material is
+stored as fields of JSON records (multiple-choice options truncated to the correct answer plus the first three
+incorrect answers and reordered); the text itself is not edited.

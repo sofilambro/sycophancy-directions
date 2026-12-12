@@ -1,0 +1,7 @@
+# Results reproduction (workflow B: CPU only, no model download). Versions of the original environment.
+# A CPU build of PyTorch is sufficient (it is used only to read the saved .pt files):
+#   pip install torch==2.2.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.2.1
+numpy==1.26.4
+matplotlib==3.8.4
+fonttools==4.51.0         # PDF font subsetting; byte-identical figure PDFs are only expected with this version

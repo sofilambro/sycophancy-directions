@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the accompanying research paper."
+title: "Evaluating the Causal Relevance of Sycophancy Directions"
+type: software
+authors:
+  - family-names: "Lambro"
+    given-names: "Sofia"
+    affiliation: "Halıcıoğlu Data Science Institute, University of California San Diego"
+license: MIT
+keywords:
+  - interpretability
+  - activation patching
+  - linear probes
+  - sycophancy
+  - Llama 3.2
+preferred-citation:
+  type: unpublished
+  title: "Evaluating the Causal Relevance of Sycophancy Directions"
+  authors:
+    - family-names: "Lambro"
+      given-names: "Sofia"
+      affiliation: "Halıcıoğlu Data Science Institute, University of California San Diego"
+  year: 2026
+  notes: "Research paper formatted with the ICML template; not an ICML publication."

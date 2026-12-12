@@ -1,0 +1,10 @@
+{
+ "n_compared": 560,
+ "n_point": 328,
+ "n_ci_bounds": 232,
+ "point_max_abs_diff": 0.0004932756423949858,
+ "point_over_rounding_tol": [],
+ "ci_max_abs_diff": 0.012812396380092989,
+ "ci_over_0p02": [],
+ "nonnumeric_mismatches": []
+}

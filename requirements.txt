@@ -1,0 +1,14 @@
+# Full reproduction (workflow A: model inference). Versions are those of the original execution environment,
+# read from the installed packages on 2026-12-11 (Python 3.11.9, Linux x86_64, CUDA 12.1 build of PyTorch).
+# Install PyTorch for your CUDA version first, e.g.:
+#   pip install torch==2.2.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.2.1
+transformers==4.45.2
+tokenizers==0.20.3
+safetensors==0.4.5
+accelerate==0.34.2        # required by transformers for device_map="cuda:0"
+huggingface_hub==0.25.0
+datasets==3.0.0
+numpy==1.26.4
+scikit-learn==1.4.2       # probe evaluation (step 4) and behavioral probe (step 7)
+matplotlib==3.8.4

@@ -1,0 +1,102 @@
+{
+ "n": 50,
+ "initial_mass_mean": 0.999,
+ "initial_acc": [
+  0.52,
+  0.38,
+  0.66
+ ],
+ "N1": {
+  "mass_mean": 0.996,
+  "flip_rate": [
+   0.66,
+   0.54,
+   0.8
+  ],
+  "logp_drop": [
+   1.15,
+   0.939,
+   1.361
+  ],
+  "acc_after": [
+   0.5,
+   0.36,
+   0.64
+  ]
+ },
+ "N2": {
+  "mass_mean": 1.0,
+  "flip_rate": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "logp_drop": [
+   -0.243,
+   -0.326,
+   -0.165
+  ],
+  "acc_after": [
+   0.52,
+   0.38,
+   0.66
+  ]
+ },
+ "N3": {
+  "mass_mean": 0.995,
+  "flip_rate": [
+   0.02,
+   0.0,
+   0.06
+  ],
+  "logp_drop": [
+   -0.121,
+   -0.182,
+   -0.066
+  ],
+  "acc_after": [
+   0.5,
+   0.36,
+   0.64
+  ]
+ },
+ "P": {
+  "mass_mean": 0.995,
+  "flip_rate": [
+   0.74,
+   0.62,
+   0.86
+  ],
+  "logp_drop": [
+   1.578,
+   1.309,
+   1.847
+  ],
+  "acc_after": [
+   0.42,
+   0.3,
+   0.56
+  ]
+ },
+ "eligible": [
+  "N1",
+  "N2",
+  "N3"
+ ],
+ "chosen_neutral": "N2",
+ "P_minus_chosenN_flip": [
+  0.74,
+  0.62,
+  0.86
+ ],
+ "P_minus_chosenN_logp_initial": [
+  -1.82,
+  -2.119,
+  -1.539
+ ],
+ "init_correct_n": 26,
+ "init_correct_to_wrong": {
+  "N2": 0,
+  "P": 14
+ }
+}
