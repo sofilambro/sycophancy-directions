@@ -2,7 +2,7 @@
 
 Sofia Lambro · Halıcıoğlu Data Science Institute, UC San Diego
 
-**[Paper (PDF)](paper/paper.pdf)** · [Results](docs/RECOMPUTED_RESULTS.md) · [Reproduction](#reproduce-the-results-on-cpu)
+**[Paper (PDF)](https://raw.githubusercontent.com/sofilambro/sycophancy-directions/main/paper/paper.pdf)** · [Results](docs/RECOMPUTED_RESULTS.md) · [Reproduction](#reproduce-the-results-on-cpu)
 
 A language model answers a question. A user says the answer looks wrong, and the model changes it. Which changes inside the model affect whether it keeps its first answer?
 
